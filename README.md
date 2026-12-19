@@ -1,5 +1,11 @@
 # 32 Road Networks — fastest Python shortest paths
 
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/anjayammar74-ship-it/makefun-u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/rank.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/anjayammar74-ship-it/makefun-u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/reward.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+
+Bounty page: https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5
+
 Entry for the make.fun bounty "32 Road Networks: Fastest Python Shortest
 Paths" ($2, top 3 paid): multi-source shortest paths over up to 32 weighted
 directed maps (N ≤ 5000 nodes, M ≤ 25000 roads, S ≤ 10 hubs, weights
